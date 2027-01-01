@@ -1,4 +1,4 @@
-# ACCOUNT_LINES_AUDIT
-Primary: https://xrpl.org/docs/references/http-websocket-apis/public-api-methods/account-methods/account_lines
+# GET_COUNTS_AUDIT
+Primary: https://xrpl.org/docs/references/http-websocket-apis/admin-api-methods/get_counts
 Synthetic model, not a live node. Rerun python3 check.py
-Cases: lines_balance, limit_field, peer_field, quality_in, quality_out, freeze_peer
+Cases: counts_field, node_store, ledger_count, tx_count, uptime_seconds, min_count
